@@ -1,101 +1,107 @@
 {
- "updated": "2026-12-02",
- "n_outcomes": 1349,
- "n_true_solds": 424,
- "mape_pct": 34.6,
- "within_10pct": 36.5,
+ "updated": "2026-12-03",
+ "n_outcomes": 1350,
+ "n_true_solds": 650,
+ "mape_pct": 35.0,
+ "within_10pct": 37.0,
  "live_vs_sold": {
-  "n": 424,
-  "median_err_pct": 12.8,
-  "lean_pct": -2.3,
+  "n": 650,
+  "median_err_pct": 13.0,
+  "lean_pct": -1.4,
   "within_10pct": 42.2
  },
  "live_by_city": {
   "Benton": {
-   "n": 48,
+   "n": 64,
    "median_err_pct": 15.8,
-   "lean_pct": -2.2,
-   "within_10pct": 37.5
+   "lean_pct": 1.2,
+   "within_10pct": 40.6
   },
   "Bossier City": {
-   "n": 253,
-   "median_err_pct": 11.4,
-   "lean_pct": -3.3,
-   "within_10pct": 47.0
+   "n": 393,
+   "median_err_pct": 11.7,
+   "lean_pct": -1.8,
+   "within_10pct": 46.6
   },
   "Haughton": {
-   "n": 71,
-   "median_err_pct": 11.9,
+   "n": 113,
+   "median_err_pct": 10.7,
    "lean_pct": -0.8,
-   "within_10pct": 43.7
+   "within_10pct": 44.2
   },
   "Minden": {
-   "n": 32,
-   "median_err_pct": 23.6,
-   "lean_pct": 12.8,
-   "within_10pct": 21.9
+   "n": 51,
+   "median_err_pct": 24.7,
+   "lean_pct": 2.8,
+   "within_10pct": 21.6
   }
  },
  "backtest": {
-  "n": 1000,
-  "median_err_pct": 10.2,
-  "lean_pct": -0.8,
-  "within_10pct": 49.5,
-  "mape_pct": 27.2,
+  "n": 999,
+  "median_err_pct": 8.9,
+  "lean_pct": -0.7,
+  "within_10pct": 52.5,
+  "mape_pct": 23.7,
   "by_city": {
    "Benton": {
-    "n": 129,
-    "median_err_pct": 9.5,
-    "lean_pct": -1.0,
-    "within_10pct": 51.2
+    "n": 108,
+    "median_err_pct": 9.9,
+    "lean_pct": -0.5,
+    "within_10pct": 50.0
    },
    "Bossier City": {
-    "n": 516,
-    "median_err_pct": 8.9,
-    "lean_pct": -1.3,
-    "within_10pct": 53.7
+    "n": 543,
+    "median_err_pct": 7.6,
+    "lean_pct": -1.0,
+    "within_10pct": 57.8
    },
    "Doyline": {
-    "n": 11,
-    "median_err_pct": 34.6,
-    "lean_pct": -21.9,
-    "within_10pct": 9.1
+    "n": 13,
+    "median_err_pct": 30.5,
+    "lean_pct": -11.5,
+    "within_10pct": 23.1
+   },
+   "Elm Grove": {
+    "n": 10,
+    "median_err_pct": 50.2,
+    "lean_pct": 50.2,
+    "within_10pct": 30.0
    },
    "Haughton": {
-    "n": 170,
-    "median_err_pct": 7.4,
-    "lean_pct": -1.6,
-    "within_10pct": 58.8
+    "n": 155,
+    "median_err_pct": 5.2,
+    "lean_pct": -1.0,
+    "within_10pct": 68.4
    },
    "Homer": {
-    "n": 18,
-    "median_err_pct": 46.4,
-    "lean_pct": 6.0,
-    "within_10pct": 5.6
+    "n": 15,
+    "median_err_pct": 44.7,
+    "lean_pct": 7.6,
+    "within_10pct": 20.0
    },
    "Minden": {
     "n": 67,
-    "median_err_pct": 22.9,
-    "lean_pct": 6.2,
-    "within_10pct": 25.4
+    "median_err_pct": 22.6,
+    "lean_pct": 4.4,
+    "within_10pct": 17.9
    },
    "Plain Dealing": {
-    "n": 15,
-    "median_err_pct": 17.6,
-    "lean_pct": 4.9,
-    "within_10pct": 33.3
+    "n": 11,
+    "median_err_pct": 52.0,
+    "lean_pct": 52.0,
+    "within_10pct": 18.2
    },
    "Princeton": {
-    "n": 21,
-    "median_err_pct": 5.7,
-    "lean_pct": -2.8,
-    "within_10pct": 52.4
+    "n": 24,
+    "median_err_pct": 5.4,
+    "lean_pct": -3.7,
+    "within_10pct": 66.7
    },
    "Springhill": {
-    "n": 19,
-    "median_err_pct": 35.9,
-    "lean_pct": 1.1,
-    "within_10pct": 26.3
+    "n": 23,
+    "median_err_pct": 30.9,
+    "lean_pct": 2.5,
+    "within_10pct": 17.4
    }
   }
  },
@@ -105,48 +111,56 @@
    "n": 1
   },
   "Benton": {
-   "factor": 1.016,
-   "n": 48
+   "factor": 0.991,
+   "n": 64
   },
   "Bossier City": {
-   "factor": 1.031,
-   "n": 253
+   "factor": 1.017,
+   "n": 393
   },
   "Cotton Valley": {
    "factor": 1.012,
    "n": 1
   },
   "Doyline": {
-   "factor": 1.004,
-   "n": 4
+   "factor": 1.029,
+   "n": 5
+  },
+  "Dubberly": {
+   "factor": 1.029,
+   "n": 1
   },
   "Elm Grove": {
-   "factor": 0.974,
-   "n": 4
+   "factor": 0.964,
+   "n": 6
   },
   "Haughton": {
-   "factor": 1.006,
-   "n": 71
+   "factor": 1.007,
+   "n": 113
   },
   "Haynesville": {
-   "factor": 1.024,
-   "n": 1
+   "factor": 1.051,
+   "n": 2
   },
   "Heflin": {
    "factor": 1.015,
    "n": 2
   },
   "Homer": {
-   "factor": 1.016,
-   "n": 5
+   "factor": 0.966,
+   "n": 6
   },
   "Minden": {
-   "factor": 0.93,
-   "n": 32
+   "factor": 0.951,
+   "n": 51
+  },
+  "Sarepta": {
+   "factor": 0.977,
+   "n": 1
   },
   "Sibley": {
-   "factor": 1.005,
-   "n": 2
+   "factor": 1.03,
+   "n": 4
   }
  }
 }
