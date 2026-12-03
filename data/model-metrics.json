@@ -37,71 +37,71 @@
   }
  },
  "backtest": {
-  "n": 999,
-  "median_err_pct": 8.9,
-  "lean_pct": -0.7,
-  "within_10pct": 52.5,
-  "mape_pct": 23.7,
+  "n": 995,
+  "median_err_pct": 8.2,
+  "lean_pct": -0.9,
+  "within_10pct": 55.3,
+  "mape_pct": 23.1,
   "by_city": {
    "Benton": {
     "n": 108,
-    "median_err_pct": 9.9,
-    "lean_pct": -0.5,
-    "within_10pct": 50.0
+    "median_err_pct": 9.4,
+    "lean_pct": -0.3,
+    "within_10pct": 52.8
    },
    "Bossier City": {
-    "n": 543,
-    "median_err_pct": 7.6,
+    "n": 542,
+    "median_err_pct": 6.8,
     "lean_pct": -1.0,
-    "within_10pct": 57.8
+    "within_10pct": 62.2
    },
    "Doyline": {
     "n": 13,
-    "median_err_pct": 30.5,
-    "lean_pct": -11.5,
-    "within_10pct": 23.1
+    "median_err_pct": 20.9,
+    "lean_pct": 12.5,
+    "within_10pct": 15.4
    },
    "Elm Grove": {
     "n": 10,
-    "median_err_pct": 50.2,
-    "lean_pct": 50.2,
-    "within_10pct": 30.0
+    "median_err_pct": 51.2,
+    "lean_pct": 51.2,
+    "within_10pct": 20.0
    },
    "Haughton": {
     "n": 155,
-    "median_err_pct": 5.2,
-    "lean_pct": -1.0,
-    "within_10pct": 68.4
+    "median_err_pct": 5.8,
+    "lean_pct": -2.4,
+    "within_10pct": 65.2
    },
    "Homer": {
     "n": 15,
-    "median_err_pct": 44.7,
+    "median_err_pct": 36.9,
     "lean_pct": 7.6,
-    "within_10pct": 20.0
+    "within_10pct": 33.3
    },
    "Minden": {
-    "n": 67,
-    "median_err_pct": 22.6,
-    "lean_pct": 4.4,
-    "within_10pct": 17.9
+    "n": 65,
+    "median_err_pct": 21.0,
+    "lean_pct": 9.9,
+    "within_10pct": 21.5
    },
    "Plain Dealing": {
     "n": 11,
-    "median_err_pct": 52.0,
-    "lean_pct": 52.0,
+    "median_err_pct": 73.9,
+    "lean_pct": 73.9,
     "within_10pct": 18.2
    },
    "Princeton": {
     "n": 24,
-    "median_err_pct": 5.4,
-    "lean_pct": -3.7,
+    "median_err_pct": 4.4,
+    "lean_pct": -2.1,
     "within_10pct": 66.7
    },
    "Springhill": {
-    "n": 23,
-    "median_err_pct": 30.9,
-    "lean_pct": 2.5,
-    "within_10pct": 17.4
+    "n": 22,
+    "median_err_pct": 26.4,
+    "lean_pct": -6.4,
+    "within_10pct": 27.3
    }
   }
  },
