@@ -15703,5 +15703,112 @@
     "median_dom": 96
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "cohorts": {
+   "Athens": {
+    "inventory": 3,
+    "median_price": 71000,
+    "median_ppsf": 48.2,
+    "median_dom": 16
+   },
+   "Benton": {
+    "inventory": 90,
+    "median_price": 451840,
+    "median_ppsf": 187.5,
+    "median_dom": 82
+   },
+   "Bossier City": {
+    "inventory": 349,
+    "median_price": 275000,
+    "median_ppsf": 151.2,
+    "median_dom": 58
+   },
+   "Bossier Parish": {
+    "inventory": 548,
+    "median_price": 291310,
+    "median_ppsf": 158.3,
+    "median_dom": 62
+   },
+   "Claiborne Parish": {
+    "inventory": 49,
+    "median_price": 107450,
+    "median_ppsf": 60.5,
+    "median_dom": 119
+   },
+   "Cotton Valley": {
+    "inventory": 1,
+    "median_price": 95000,
+    "median_ppsf": 88.3,
+    "median_dom": 20
+   },
+   "Doyline": {
+    "inventory": 17,
+    "median_price": 229500,
+    "median_ppsf": 137.9,
+    "median_dom": 128
+   },
+   "Dubberly": {
+    "inventory": 3,
+    "median_price": 147500,
+    "median_ppsf": 152.1,
+    "median_dom": 106
+   },
+   "Elm Grove": {
+    "inventory": 7,
+    "median_price": 186000,
+    "median_ppsf": 128.8,
+    "median_dom": 109
+   },
+   "Haughton": {
+    "inventory": 101,
+    "median_price": 266495,
+    "median_ppsf": 164.8,
+    "median_dom": 60
+   },
+   "Haynesville": {
+    "inventory": 19,
+    "median_price": 60000,
+    "median_ppsf": 44.4,
+    "median_dom": 119
+   },
+   "Heflin": {
+    "inventory": 3,
+    "median_price": 235000,
+    "median_ppsf": 130.6,
+    "median_dom": 124
+   },
+   "Homer": {
+    "inventory": 27,
+    "median_price": 220000,
+    "median_ppsf": 97.9,
+    "median_dom": 78
+   },
+   "Minden": {
+    "inventory": 48,
+    "median_price": 216200,
+    "median_ppsf": 103.8,
+    "median_dom": 96
+   },
+   "Sibley": {
+    "inventory": 7,
+    "median_price": 299900,
+    "median_ppsf": 115.5,
+    "median_dom": 38
+   },
+   "Waterfront": {
+    "inventory": 38,
+    "median_price": 494900,
+    "median_ppsf": 195.5,
+    "median_dom": 78
+   },
+   "Webster Parish": {
+    "inventory": 78,
+    "median_price": 225000,
+    "median_ppsf": 112.9,
+    "median_dom": 97
+   }
+  }
  }
 ]
