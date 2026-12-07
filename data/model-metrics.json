@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06",
- "n_outcomes": 1381,
+ "updated": "2026-12-07",
+ "n_outcomes": 1382,
  "n_true_solds": 650,
  "mape_pct": 35.2,
- "within_10pct": 36.6,
+ "within_10pct": 36.7,
  "live_vs_sold": {
   "n": 650,
   "median_err_pct": 13.0,
