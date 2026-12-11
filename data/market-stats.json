@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "cohorts": {
   "Athens": {
    "inventory": 3,
@@ -32,8 +32,8 @@
     "2010s": 188.0,
     "2020s": 210.0
    },
-   "new_7d": 41,
-   "price_cuts_7d": 3,
+   "new_7d": 40,
+   "price_cuts_7d": 2,
    "pending_7d": 0
   },
   "Bossier City": {
@@ -54,8 +54,8 @@
     "2010s": 174.0,
     "2020s": 184.7
    },
-   "new_7d": 348,
-   "price_cuts_7d": 18,
+   "new_7d": 344,
+   "price_cuts_7d": 16,
    "pending_7d": 1
   },
   "Bossier Parish": {
@@ -76,8 +76,8 @@
     "2010s": 173.7,
     "2020s": 188.9
    },
-   "new_7d": 450,
-   "price_cuts_7d": 29,
+   "new_7d": 445,
+   "price_cuts_7d": 25,
    "pending_7d": 4
   },
   "Claiborne Parish": {
@@ -100,7 +100,7 @@
     "2020s": 236.4
    },
    "new_7d": 13,
-   "price_cuts_7d": 4,
+   "price_cuts_7d": 3,
    "pending_7d": 5
   },
   "Doyline": {
@@ -108,7 +108,7 @@
    "mobile_count": 3,
    "median_price": 225000,
    "median_ppsf": 137.9,
-   "median_dom": 112,
+   "median_dom": 113,
    "ppsf_by_decade": {
     "1950s": 160.9,
     "1960s": 151.0,
@@ -118,7 +118,7 @@
     "2010s": 101.1
    },
    "new_7d": 2,
-   "price_cuts_7d": 1,
+   "price_cuts_7d": 0,
    "pending_7d": 1
   },
   "Dubberly": {
@@ -164,7 +164,7 @@
     "2020s": 190.6
    },
    "new_7d": 59,
-   "price_cuts_7d": 8,
+   "price_cuts_7d": 7,
    "pending_7d": 2
   },
   "Haynesville": {
@@ -205,7 +205,7 @@
    "mobile_count": 2,
    "median_price": 217500,
    "median_ppsf": 95.7,
-   "median_dom": 79,
+   "median_dom": 80,
    "ppsf_by_decade": {
     "1930s": 85.8,
     "1940s": 46.1,
@@ -219,7 +219,7 @@
     "2020s": 236.4
    },
    "new_7d": 8,
-   "price_cuts_7d": 3,
+   "price_cuts_7d": 2,
    "pending_7d": 3
   },
   "Minden": {
@@ -242,7 +242,7 @@
     "2020s": 206.7
    },
    "new_7d": 14,
-   "price_cuts_7d": 4,
+   "price_cuts_7d": 2,
    "pending_7d": 2
   },
   "Sibley": {
@@ -257,7 +257,7 @@
     "2020s": 423.2
    },
    "new_7d": 1,
-   "price_cuts_7d": 2,
+   "price_cuts_7d": 1,
    "pending_7d": 2
   },
   "Waterfront": {
@@ -277,7 +277,7 @@
     "2020s": 236.4
    },
    "new_7d": 9,
-   "price_cuts_7d": 3,
+   "price_cuts_7d": 1,
    "pending_7d": 3
   },
   "Webster Parish": {
@@ -285,7 +285,7 @@
    "mobile_count": 11,
    "median_price": 225000,
    "median_ppsf": 112.9,
-   "median_dom": 92,
+   "median_dom": 93,
    "ppsf_by_decade": {
     "1850s": 152.1,
     "1920s": 51.9,
@@ -301,7 +301,7 @@
     "2020s": 206.7
    },
    "new_7d": 17,
-   "price_cuts_7d": 8,
+   "price_cuts_7d": 4,
    "pending_7d": 7
   }
  }
