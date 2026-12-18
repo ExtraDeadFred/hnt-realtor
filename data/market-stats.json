@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "cohorts": {
   "Athens": {
    "inventory": 3,
@@ -16,11 +16,11 @@
    "pending_7d": 0
   },
   "Benton": {
-   "inventory": 84,
+   "inventory": 83,
    "mobile_count": 8,
-   "median_price": 444950,
-   "median_ppsf": 186.9,
-   "median_dom": 81,
+   "median_price": 440000,
+   "median_ppsf": 187.5,
+   "median_dom": 80,
    "ppsf_by_decade": {
     "1940s": 120.3,
     "1950s": 116.3,
@@ -29,69 +29,69 @@
     "1980s": 200.0,
     "1990s": 195.5,
     "2000s": 178.7,
-    "2010s": 179.6,
+    "2010s": 183.5,
     "2020s": 209.2
    },
-   "new_7d": 3,
-   "price_cuts_7d": 3,
+   "new_7d": 2,
+   "price_cuts_7d": 4,
    "pending_7d": 0
   },
   "Bossier City": {
-   "inventory": 351,
+   "inventory": 356,
    "mobile_count": 4,
-   "median_price": 279935,
-   "median_ppsf": 151.4,
+   "median_price": 279468,
+   "median_ppsf": 152.6,
    "median_dom": 64,
    "ppsf_by_decade": {
     "1930s": 46.3,
     "1940s": 61.5,
-    "1950s": 110.7,
+    "1950s": 111.0,
     "1960s": 98.7,
-    "1970s": 131.0,
-    "1980s": 132.4,
+    "1970s": 129.7,
+    "1980s": 131.9,
     "1990s": 149.7,
-    "2000s": 165.9,
+    "2000s": 166.5,
     "2010s": 176.1,
-    "2020s": 185.1
+    "2020s": 185.7
    },
-   "new_7d": 23,
+   "new_7d": 28,
    "price_cuts_7d": 16,
    "pending_7d": 0
   },
   "Bossier Parish": {
-   "inventory": 543,
+   "inventory": 544,
    "mobile_count": 26,
-   "median_price": 294500,
-   "median_ppsf": 157.9,
-   "median_dom": 68,
+   "median_price": 292310,
+   "median_ppsf": 158.2,
+   "median_dom": 69,
    "ppsf_by_decade": {
     "1930s": 46.3,
     "1940s": 70.5,
-    "1950s": 111.0,
+    "1950s": 112.2,
     "1960s": 114.5,
-    "1970s": 132.2,
-    "1980s": 143.4,
+    "1970s": 130.5,
+    "1980s": 143.3,
     "1990s": 149.9,
-    "2000s": 166.4,
-    "2010s": 172.8,
-    "2020s": 189.0
+    "2000s": 166.5,
+    "2010s": 173.3,
+    "2020s": 192.4
    },
-   "new_7d": 30,
+   "new_7d": 34,
    "price_cuts_7d": 25,
    "pending_7d": 0
   },
   "Claiborne Parish": {
-   "inventory": 47,
+   "inventory": 48,
    "mobile_count": 3,
-   "median_price": 102450,
+   "median_price": 100000,
    "median_ppsf": 60.5,
-   "median_dom": 125,
+   "median_dom": 119,
    "ppsf_by_decade": {
     "1920s": 47.0,
-    "1930s": 85.8,
+    "1930s": 80.4,
     "1940s": 35.6,
     "1950s": 58.1,
-    "1960s": 56.7,
+    "1960s": 52.8,
     "1970s": 22.9,
     "1980s": 179.2,
     "1990s": 229.4,
@@ -100,7 +100,7 @@
     "2020s": 236.4
    },
    "new_7d": 2,
-   "price_cuts_7d": 1,
+   "price_cuts_7d": 2,
    "pending_7d": 0
   },
   "Doyline": {
@@ -108,7 +108,7 @@
    "mobile_count": 3,
    "median_price": 225000,
    "median_ppsf": 145.8,
-   "median_dom": 99,
+   "median_dom": 100,
    "ppsf_by_decade": {
     "1950s": 160.9,
     "1960s": 151.0,
@@ -126,7 +126,7 @@
    "mobile_count": 2,
    "median_price": 147500,
    "median_ppsf": 152.1,
-   "median_dom": 119,
+   "median_dom": 120,
    "ppsf_by_decade": {
     "1850s": 152.1
    },
@@ -139,7 +139,7 @@
    "mobile_count": 3,
    "median_price": 186000,
    "median_ppsf": 128.8,
-   "median_dom": 122,
+   "median_dom": 123,
    "ppsf_by_decade": {
     "1960s": 128.8
    },
@@ -148,11 +148,11 @@
    "pending_7d": 0
   },
   "Haughton": {
-   "inventory": 102,
+   "inventory": 99,
    "mobile_count": 11,
-   "median_price": 267990,
-   "median_ppsf": 165.2,
-   "median_dom": 69,
+   "median_price": 266495,
+   "median_ppsf": 165.3,
+   "median_dom": 68,
    "ppsf_by_decade": {
     "1950s": 151.6,
     "1960s": 141.7,
@@ -160,11 +160,11 @@
     "1980s": 147.0,
     "1990s": 141.0,
     "2000s": 158.7,
-    "2010s": 167.3,
-    "2020s": 190.6
+    "2010s": 168.3,
+    "2020s": 197.7
    },
    "new_7d": 4,
-   "price_cuts_7d": 6,
+   "price_cuts_7d": 5,
    "pending_7d": 0
   },
   "Haynesville": {
@@ -172,7 +172,7 @@
    "mobile_count": 0,
    "median_price": 75000,
    "median_ppsf": 37.4,
-   "median_dom": 132,
+   "median_dom": 133,
    "ppsf_by_decade": {
     "1920s": 54.1,
     "1940s": 25.2,
@@ -190,7 +190,7 @@
    "mobile_count": 0,
    "median_price": 235000,
    "median_ppsf": 130.6,
-   "median_dom": 137,
+   "median_dom": 138,
    "ppsf_by_decade": {
     "1950s": 179.1,
     "1960s": 69.1,
@@ -201,16 +201,16 @@
    "pending_7d": 0
   },
   "Homer": {
-   "inventory": 26,
+   "inventory": 27,
    "mobile_count": 2,
-   "median_price": 212250,
-   "median_ppsf": 95.7,
-   "median_dom": 79,
+   "median_price": 209500,
+   "median_ppsf": 93.5,
+   "median_dom": 77,
    "ppsf_by_decade": {
-    "1930s": 85.8,
+    "1930s": 80.4,
     "1940s": 46.1,
     "1950s": 51.3,
-    "1960s": 80.1,
+    "1960s": 70.4,
     "1970s": 163.6,
     "1980s": 222.1,
     "1990s": 229.4,
@@ -219,7 +219,7 @@
     "2020s": 236.4
    },
    "new_7d": 2,
-   "price_cuts_7d": 0,
+   "price_cuts_7d": 1,
    "pending_7d": 0
   },
   "Minden": {
@@ -227,7 +227,7 @@
    "mobile_count": 3,
    "median_price": 224950,
    "median_ppsf": 101.5,
-   "median_dom": 75,
+   "median_dom": 76,
    "ppsf_by_decade": {
     "1920s": 51.9,
     "1930s": 71.2,
@@ -241,8 +241,8 @@
     "2010s": 166.8,
     "2020s": 206.7
    },
-   "new_7d": 6,
-   "price_cuts_7d": 2,
+   "new_7d": 5,
+   "price_cuts_7d": 1,
    "pending_7d": 0
   },
   "Sibley": {
@@ -250,7 +250,7 @@
    "mobile_count": 2,
    "median_price": 299900,
    "median_ppsf": 115.5,
-   "median_dom": 51,
+   "median_dom": 52,
    "ppsf_by_decade": {
     "1960s": 38.8,
     "1970s": 120.0,
@@ -265,7 +265,7 @@
    "mobile_count": 3,
    "median_price": 505000,
    "median_ppsf": 196.7,
-   "median_dom": 98,
+   "median_dom": 100,
    "ppsf_by_decade": {
     "1950s": 186.9,
     "1960s": 128.8,
@@ -285,7 +285,7 @@
    "mobile_count": 10,
    "median_price": 225000,
    "median_ppsf": 110.4,
-   "median_dom": 78,
+   "median_dom": 80,
    "ppsf_by_decade": {
     "1850s": 152.1,
     "1920s": 51.9,
@@ -300,8 +300,8 @@
     "2010s": 134.0,
     "2020s": 206.7
    },
-   "new_7d": 6,
-   "price_cuts_7d": 2,
+   "new_7d": 5,
+   "price_cuts_7d": 1,
    "pending_7d": 0
   }
  }
