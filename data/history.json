@@ -17462,5 +17462,106 @@
     "median_dom": 78
    }
   }
+ },
+ {
+  "date": "2026-12-21",
+  "cohorts": {
+   "Athens": {
+    "inventory": 3,
+    "median_price": 67500,
+    "median_ppsf": 45.4,
+    "median_dom": 34
+   },
+   "Benton": {
+    "inventory": 85,
+    "median_price": 439000,
+    "median_ppsf": 186.3,
+    "median_dom": 79
+   },
+   "Bossier City": {
+    "inventory": 345,
+    "median_price": 279999,
+    "median_ppsf": 152.9,
+    "median_dom": 61
+   },
+   "Bossier Parish": {
+    "inventory": 534,
+    "median_price": 295000,
+    "median_ppsf": 158.5,
+    "median_dom": 67
+   },
+   "Claiborne Parish": {
+    "inventory": 48,
+    "median_price": 100000,
+    "median_ppsf": 60.5,
+    "median_dom": 122
+   },
+   "Doyline": {
+    "inventory": 15,
+    "median_price": 229500,
+    "median_ppsf": 147.9,
+    "median_dom": 93
+   },
+   "Dubberly": {
+    "inventory": 3,
+    "median_price": 147500,
+    "median_ppsf": 152.1,
+    "median_dom": 123
+   },
+   "Elm Grove": {
+    "inventory": 6,
+    "median_price": 186000,
+    "median_ppsf": 128.8,
+    "median_dom": 126
+   },
+   "Haughton": {
+    "inventory": 98,
+    "median_price": 267990,
+    "median_ppsf": 165.6,
+    "median_dom": 68
+   },
+   "Haynesville": {
+    "inventory": 18,
+    "median_price": 75000,
+    "median_ppsf": 35.6,
+    "median_dom": 136
+   },
+   "Heflin": {
+    "inventory": 2,
+    "median_price": 248500,
+    "median_ppsf": 154.8,
+    "median_dom": 91
+   },
+   "Homer": {
+    "inventory": 27,
+    "median_price": 195000,
+    "median_ppsf": 93.5,
+    "median_dom": 80
+   },
+   "Minden": {
+    "inventory": 51,
+    "median_price": 224950,
+    "median_ppsf": 104.5,
+    "median_dom": 76
+   },
+   "Sibley": {
+    "inventory": 7,
+    "median_price": 299900,
+    "median_ppsf": 115.5,
+    "median_dom": 55
+   },
+   "Waterfront": {
+    "inventory": 33,
+    "median_price": 505000,
+    "median_ppsf": 196.7,
+    "median_dom": 102
+   },
+   "Webster Parish": {
+    "inventory": 78,
+    "median_price": 229500,
+    "median_ppsf": 114.0,
+    "median_dom": 79
+   }
+  }
  }
 ]
