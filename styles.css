@@ -371,11 +371,11 @@ input, select, textarea {
 /* === HERO === */
 .hero {
   position: relative;
-  min-height: 90vh;
+  min-height: 76vh;  /* leaves room for the "Hi, I'm Catherine" intro on the first screen */
   display: flex;
   align-items: center;
   background:
-    linear-gradient(135deg, rgba(27,42,74,0.85) 0%, rgba(17,29,51,0.6) 100%),
+    linear-gradient(135deg, rgba(27,42,74,0.40) 0%, rgba(17,29,51,0.12) 100%),
     url('assets/hero.jpg') center / cover no-repeat,
     linear-gradient(160deg, #2d4a6b 0%, #1B2A4A 30%, #3d6b4a 70%, #2C4A3E 100%);
   background-size: cover;
@@ -397,12 +397,14 @@ input, select, textarea {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to right, rgba(27,42,74,0.7) 0%, rgba(27,42,74,0.2) 100%);
+  /* lighter on the right so the lake photo shows; still dark behind the headline */
+  background: linear-gradient(to right, rgba(27,42,74,0.62) 0%, rgba(27,42,74,0.28) 45%, rgba(27,42,74,0.05) 100%);
 }
 
 .hero-content {
   position: relative;
   z-index: 2;
+  text-shadow: 0 1px 12px rgba(17,29,51,0.55);  /* readable over the lighter photo */
   max-width: 640px;
   padding: 80px 24px;
 }

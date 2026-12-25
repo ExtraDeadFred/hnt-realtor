@@ -23,6 +23,7 @@
     .idx-intro a { color: var(--navy); font-weight: 600; }
     /* The MLS search is a full app; give it the rest of the screen */
     .idx-frame { display: block; width: 100%; height: calc(100vh - 170px); min-height: 640px; border: 0; border-top: 1px solid var(--border); background: var(--white); }
+    .idx-tip { max-width: 1200px; margin: 0 auto 12px; padding: 10px 20px; background: #FBF5EA; border-left: 4px solid var(--gold); font-size: 0.95rem; color: var(--text); }
     .idx-note { max-width: 1200px; margin: 0 auto; padding: 10px 20px 24px; font-size: 0.82rem; color: var(--text-muted); }
   </style>
 </head>
@@ -40,6 +41,7 @@
       <nav class="nav" id="nav">
         <ul class="nav-list">
           <li><a href="search.html" class="nav-link" style="color: var(--gold);">Search Homes</a></li>
+          <li><a href="listings.html" class="nav-link">Listings</a></li>
           <li><a href="market.html" class="nav-link">Market</a></li>
           <li><a href="areas.html" class="nav-link">Areas</a></li>
           <li><a href="index.html#about" class="nav-link">About</a></li>
@@ -55,8 +57,11 @@
   <main class="idx-page">
     <div class="idx-intro">
       <h1>Search Homes for Sale</h1>
-      <p>Found one you like? Call or text Catherine at <a href="tel:3182680854">(318) 268-0854</a> to see it.</p>
+      <p>Found one you like? Call or text Catherine at <a href="tel:3182680854">(318) 268-0854</a>.</p>
     </div>
+    <!-- Matrix quirk (verified 2026-12-25): closing the filter box without
+         applying leaves the map at max zoom with 0 results; Apply loads it. -->
+    <p class="idx-tip"><b>How to search:</b> choose a price, beds or property type in the filter box (or leave it blank), then click <b>Apply</b> to load the map. Clicking Close skips the search and leaves the map empty.</p>
     <iframe class="idx-frame" src="https://ntrdd.mlsmatrix.com/Matrix/public/IDX.aspx?idx=1a9e4728"
             title="MLS home search map for northwest Louisiana" loading="eager"></iframe>
     <p class="idx-note">Listings are provided by NTREIS through Internet Data Exchange (IDX) and are updated by the MLS. Information is deemed reliable but not guaranteed. Not every listing shown is Catherine's; she can help you with any of them.</p>
