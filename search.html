@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Search Homes for Sale in Northwest Louisiana | Catherine C. Hunt, REALTOR®</title>
+  <meta name="description" content="Search every home for sale in Minden, Webster Parish, Bossier Parish, Claiborne Parish and Lake Claiborne on the live NTREIS MLS map with Catherine C. Hunt, REALTOR®." />
+  <link rel="canonical" href="https://extradeadfred.github.io/hnt-realtor/search.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Search Northwest Louisiana Homes for Sale" />
+  <meta property="og:description" content="Live MLS map search for Minden, Bossier, Claiborne and surrounding parishes." />
+  <meta property="og:url" content="https://extradeadfred.github.io/hnt-realtor/search.html" />
+  <meta property="og:image" content="https://extradeadfred.github.io/hnt-realtor/assets/hero.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .idx-page { padding: 40px 0 0; background: var(--bg); }
+    .idx-intro { max-width: 1200px; margin: 0 auto; padding: 18px 20px 12px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; }
+    .idx-intro h1 { font-family: var(--font-serif); color: var(--navy); font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 0; }
+    .idx-intro p { margin: 0; color: var(--text-muted); font-size: 0.95rem; }
+    .idx-intro a { color: var(--navy); font-weight: 600; }
+    /* The MLS search is a full app; give it the rest of the screen */
+    .idx-frame { display: block; width: 100%; height: calc(100vh - 170px); min-height: 640px; border: 0; border-top: 1px solid var(--border); background: var(--white); }
+    .idx-note { max-width: 1200px; margin: 0 auto; padding: 10px 20px 24px; font-size: 0.82rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>📞 <a href="tel:3182680854">(318) 268-0854</a></span>
+    <span>✉ <a href="mailto:forsalebyhunt@gmail.com">forsalebyhunt@gmail.com</a></span>
+  </div>
+  <header class="header scrolled" id="header">
+    <div class="header-inner container">
+      <a href="index.html" class="logo">
+        <span class="logo-name">Catherine C. Hunt</span>
+        <span class="logo-title">REALTOR® | LaState Realty LLC</span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="search.html" class="nav-link" style="color: var(--gold);">Search Homes</a></li>
+          <li><a href="market.html" class="nav-link">Market</a></li>
+          <li><a href="areas.html" class="nav-link">Areas</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#contact" class="nav-link nav-link--cta">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="idx-page">
+    <div class="idx-intro">
+      <h1>Search Homes for Sale</h1>
+      <p>Found one you like? Call or text Catherine at <a href="tel:3182680854">(318) 268-0854</a> to see it.</p>
+    </div>
+    <iframe class="idx-frame" src="https://ntrdd.mlsmatrix.com/Matrix/public/IDX.aspx?idx=b7773bc3"
+            title="MLS home search map for northwest Louisiana" loading="eager"></iframe>
+    <p class="idx-note">Listings are provided by NTREIS through Internet Data Exchange (IDX) and are updated by the MLS. Information is deemed reliable but not guaranteed. Not every listing shown is Catherine's; she can help you with any of them.</p>
+  </main>
+
+  <footer class="footer" style="padding-top: 8px;">
+    <div class="footer-bottom">
+      <p>© 2026 Catherine Charping-Hunt, REALTOR® | LaState Realty LLC | 119 N. Tanglewood Dr, Minden, LA 71055 | (318) 268-0854</p>
+      <p><a href="index.html">Home</a> · <a href="market.html">Market</a> · <a href="areas.html">Areas</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

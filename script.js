@@ -246,27 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  // === SEARCH BUTTON ===
-  // Builds a Zillow search from the form fields. Swap for IDX search when
-  // MLS/IDX access is available.
-  const searchBtn = document.querySelector('.btn--search');
-  if (searchBtn) {
-    searchBtn.addEventListener('click', () => {
-      const locationInput = document.querySelector('.search-field input');
-      const selects = document.querySelectorAll('.search-row select');
-      const query = (locationInput && locationInput.value.trim()) || 'Minden, LA';
-      const parsePrice = v => Number(v.replace(/[^0-9]/g, '')) || null;
-      const filterState = {};
-      const minPrice = selects[0] && parsePrice(selects[0].value);
-      const maxPrice = selects[1] && parsePrice(selects[1].value);
-      const minBeds = selects[2] && parseInt(selects[2].value, 10);
-      if (minPrice || maxPrice) filterState.price = { ...(minPrice && { min: minPrice }), ...(maxPrice && { max: maxPrice }) };
-      if (minBeds) filterState.beds = { min: minBeds };
-      const state = { usersSearchTerm: query, filterState };
-      const searchUrl = `https://www.zillow.com/homes/for_sale/?searchQueryState=${encodeURIComponent(JSON.stringify(state))}`;
-      window.open(searchUrl, '_blank');
-    });
-  }
+  // Home search is her NTREIS IDX map on search.html (no more Zillow hand-off).
 
   // === LIVE MARKET STATS (index page cards) ===
   // market.html populates its own stats; here we refresh the injected values.
@@ -286,24 +266,5 @@ document.addEventListener('DOMContentLoaded', () => {
       })
       .catch(() => {});
   }
-
-  // Quick search tags
-  document.querySelectorAll('.quick-tag').forEach(tag => {
-    tag.addEventListener('click', (e) => {
-      e.preventDefault();
-      const label = tag.textContent.trim();
-      // Portal searches for now — swap to IDX search when MLS access is available
-      const tagMap = {
-        'Minden Homes':        'https://www.zillow.com/minden-la/',
-        'Waterfront':          'https://www.realtor.com/realestateandhomes-search/Homer_LA/with_waterfront',
-        'Near Barksdale AFB':  'https://www.zillow.com/haughton-la/',
-        'Under $200K':         'https://www.realtor.com/realestateandhomes-search/Minden_LA/price-na-200000',
-        'Acreage & Rural':     'https://www.realtor.com/realestateandhomes-search/Minden_LA/type-land',
-        'New Construction':    'https://www.zillow.com/bossier-city-la/new-homes/',
-      };
-      const url = tagMap[label] || 'https://www.zillow.com/minden-la/';
-      window.open(url, '_blank');
-    });
-  });
 
 });
