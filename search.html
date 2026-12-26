@@ -23,7 +23,7 @@
     .idx-intro a { color: var(--navy); font-weight: 600; }
     /* The MLS search is a full app; give it the rest of the screen */
     .idx-frame { display: block; width: 100%; height: calc(100vh - 170px); min-height: 640px; border: 0; border-top: 1px solid var(--border); background: var(--white); }
-    .idx-tip { max-width: 1200px; margin: 0 auto 12px; padding: 10px 20px; background: #FBF5EA; border-left: 4px solid var(--gold); font-size: 0.95rem; color: var(--text); }
+    .idx-tip { max-width: 1200px; margin: 0 auto 12px; padding: 12px 20px; background: #FBF5EA; border-left: 4px solid var(--gold); font-size: 1rem; color: var(--text); }
     .idx-note { max-width: 1200px; margin: 0 auto; padding: 10px 20px 24px; font-size: 0.82rem; color: var(--text-muted); }
   </style>
 </head>
@@ -61,9 +61,23 @@
     </div>
     <!-- Matrix quirk (verified 2026-12-25): closing the filter box without
          applying leaves the map at max zoom with 0 results; Apply loads it. -->
-    <p class="idx-tip"><b>How to search:</b> choose a price, beds or property type in the filter box (or leave it blank), then click <b>Apply</b> to load the map. Clicking Close skips the search and leaves the map empty.</p>
-    <iframe class="idx-frame" src="https://ntrdd.mlsmatrix.com/Matrix/public/IDX.aspx?idx=1a9e4728"
+    <p class="idx-tip"><b>How to search:</b> pick any filters you want (or none), then click <b>Apply</b> to load the map. Then click a numbered cluster near you, or zoom in, to see the homes. Clicking Close instead of Apply leaves the map empty.</p>
+    <iframe class="idx-frame" id="idx-frame" src="https://ntrdd.mlsmatrix.com/Matrix/public/IDX.aspx?idx=1a9e4728"
             title="MLS home search map for northwest Louisiana" loading="eager"></iframe>
+    <script>
+      // The MLS filter box takes focus when it opens, and the browser scrolls the
+      // page down to it, which hides the how-to tip above. Put the page back at the
+      // top for the first few seconds unless the visitor has started scrolling.
+      (function () {
+        var touched = false, stop = Date.now() + 6000;
+        ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) {
+          window.addEventListener(ev, function () { touched = true; }, { passive: true, once: true });
+        });
+        window.addEventListener('scroll', function () {
+          if (!touched && Date.now() < stop && window.scrollY > 0) window.scrollTo(0, 0);
+        }, { passive: true });
+      })();
+    </script>
     <p class="idx-note">Listings are provided by NTREIS through Internet Data Exchange (IDX) and are updated by the MLS. Information is deemed reliable but not guaranteed. Not every listing shown is Catherine's; she can help you with any of them.</p>
   </main>
 
