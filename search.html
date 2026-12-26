@@ -69,7 +69,10 @@
       // page down to it, which hides the how-to tip above. Put the page back at the
       // top for the first few seconds unless the visitor has started scrolling.
       (function () {
-        var touched = false, stop = Date.now() + 6000;
+        var touched = false, stop = Date.now() + 20000;
+        document.getElementById('idx-frame').addEventListener('load', function () {
+          stop = Date.now() + 5000;   // the filter box grabs focus shortly after the map loads
+        });
         ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) {
           window.addEventListener(ev, function () { touched = true; }, { passive: true, once: true });
         });
