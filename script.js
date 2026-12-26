@@ -43,8 +43,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   overlay.addEventListener('click', closeNav);
 
-  // Close on nav link click (mobile)
-  nav.querySelectorAll('a').forEach(link => {
+  // Close on nav link click (mobile). Skip the "Areas" trigger: it only
+  // expands its sub-menu, so closing here would hide the menu just opened.
+  nav.querySelectorAll('a:not(.nav-link--dropdown)').forEach(link => {
     link.addEventListener('click', () => {
       if (window.innerWidth <= 900) closeNav();
     });

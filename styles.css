@@ -1577,7 +1577,9 @@ a.contact-item:hover { color: var(--navy); }
     position: fixed;
     inset: 0;
     background: rgba(0,0,0,0.4);
-    z-index: 499;
+    /* Must sit below .header (z-index 100): the slide-out .nav lives inside the
+       header's stacking context, so anything above 100 here covers the links. */
+    z-index: 99;
   }
 
   .nav-overlay.active { display: block; }
